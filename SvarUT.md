@@ -27,12 +27,14 @@
 ## Sette opp test bruker for mottak
 
 En må velge postkasse eller en kan bruke altinn. Hvis en ønsker å bruke altinn velger en ikke postkasse.
-Hvis du vil velge postkasse må en registrere dette 2 plasser.
+Gå til enten digipost eller eboks sine testmiljø å lag en konto:
+* Digipost postkasse: https://www.difitest.digipost.no/
+* eBoks postkasse: http://demo2-www.e-boks.no/default.aspx
+
+Sjekk at postkasse er registrert i begge testmiljø:
 https://brukerprofil-ver2.difi.no/minprofil/ og https://brukerprofil-ver1.difi.no/minprofil/
-Dette er fordi digidr har 2 testmiljø, og leverandørene bruker her forskjellig testmiljø.
 
-![Velg postkasse](digdir_velgpostkasse.png)
-
+Digdir har 2 testmiljø for KRR og idporten, de forskjellige leverandørene bruker forskjellig testmiljø. Derfor må en sjekke i begge.
 
 ## Sende brev
 1. Gå til SvarUt test https://test.svarut.ks.no/
