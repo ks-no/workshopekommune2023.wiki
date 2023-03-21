@@ -1,0 +1,46 @@
+# SvarUt oppgave
+
+1. Lage SvarUt konto
+2. Gi seg sjølv tilgang
+3. Sende brev via manuell forsendelse
+
+
+## Lage SvarUt konto
+
+1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester 
+2. Ta i bruk SvarUt og signer avtale.
+3. Opprett konto ![Opprett konto](svarut_konto.png)
+4. Følg wizard
+   1. Gi kontoen et navn
+   2. Legg inn en fiktiv returadresse (orgnr trenger ikke stemme)
+   3. Velg printleverandør, ingenting blir sendt til grafisk digital i test.
+   4. Trykk opprett konto
+   5. Forside tekst kan en legge inn hvis en ønsker
+   6. Varling til altinn for å teste sending til altinn
+   7. Digital postkasse til innbyggere, bruk ks sitt orgnr i test: 971032146. I produksjon må kommunen sjølv ha avtale med Digdir om bruk av digital post til innbyggere.
+   8. Aktiver konto !!!! ![Aktiver konto](svarut_aktiver.png)
+9. Velg fanen brukere ![Legg til bruker](svarut_brukere.png)
+10. Legg til en bruker, bruk fødselsnummeret du fikk utlevert.
+11. Gi brukeren tilgang til å lese og sende brev. ![Gi tilgang](svarut_tilgang.png)
+
+
+## Sette opp test bruker for mottak
+
+### Bruk altinn som meldingsboks
+
+
+## Sende brev
+1. Gå til SvarUt test https://test.svarut.ks.no/
+2. Velg logg inn
+3. I menyen på toppen velg "send forsendelse"
+4. Velg send til en eller flere mottakere
+5. Fyll inn en tittel
+6. Last opp en pdf fil. Eventuelt bruk denne Small.pdf
+7. Legg til mottaker, bruk fødselsnummer på testbruker og skriv inn en fiktiv adresse.
+8. Trykk "Start utsending" ![Send](svarut_send.png)
+
+
+## Se brevet i loggen
+
+1. Velg forsendelser i menyen
+2. Se om du finner forsendelsen du nettopp sendte. ![Forsendelser](svarut_forsendelser.png)
