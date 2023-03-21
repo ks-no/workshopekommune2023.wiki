@@ -1,8 +1,8 @@
 # SvarUt oppgave
 
 1. Lage SvarUt konto
-2. Gi seg sjølv tilgang
 3. Sende brev via manuell forsendelse
+4. Se om brevet er komt fram
 
 
 ## Lage SvarUt konto
@@ -26,7 +26,12 @@
 
 ## Sette opp test bruker for mottak
 
-### Bruk altinn som meldingsboks
+En må velge postkasse eller en kan bruke altinn. Hvis en ønsker å bruke altinn velger en ikke postkasse.
+Hvis du vil velge postkasse må en registrere dette 2 plasser.
+https://brukerprofil-ver2.difi.no/minprofil/ og https://brukerprofil-ver1.difi.no/minprofil/
+Dette er fordi digidr har 2 testmiljø, og leverandørene bruker her forskjellig testmiljø.
+
+![Velg postkasse](digdir_velgpostkasse.png)
 
 
 ## Sende brev
@@ -44,3 +49,9 @@
 
 1. Velg forsendelser i menyen
 2. Se om du finner forsendelsen du nettopp sendte. ![Forsendelser](svarut_forsendelser.png)
+
+## Sjekk om brevet er komt fram
+
+* Hvis du ikke valgte postkasse se i Altinn https://tt02.altinn.no
+* Digipost postkasse: https://www.difitest.digipost.no/
+* eBoks postkasse: http://demo2-www.e-boks.no/default.aspx
