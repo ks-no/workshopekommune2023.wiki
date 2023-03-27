@@ -24,7 +24,7 @@ Testbrukere kan logge inn med testid.
 Her er en liste over tjenester en kan ta i bruk, og deloppgaver for hver tjeneste. En må ikke følge listen men kan fritt velge hva en ønsker.
 
 1. [Opprett SvarUT konto og send forsendelser gjennom SvarUt](SvarUT)
-2. Ta i bruk Fiks melding: del dokument og del en fil
+2. [Ta i bruk Fiks melding: del dokument og del en fil](Deldokument)
 3. Ta i bruk Fiks melding: Sms og send smser (smser blir ikke sendt fra testmiljøet)
 4. Ta i bruk Fiks melding: eDialog send et brev via edialog. (krever at SvarUT er er gjort)
 5. Ta i bruk Fiks register, lag en rolle for søk i folkeregisteret og søk etter en person. Ta ut inntekts data for en person
