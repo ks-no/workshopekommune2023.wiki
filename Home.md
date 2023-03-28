@@ -28,6 +28,6 @@ Her er en liste over tjenester en kan ta i bruk, og deloppgaver for hver tjenest
 3. [Ta i bruk Fiks melding: Sms og send smser (smser blir ikke sendt fra testmiljøet)](Sms)
 4. Ta i bruk Fiks melding: eDialog send et brev via edialog. (krever at SvarUT er er gjort)
 5. Ta i bruk Fiks register, lag en rolle for søk i folkeregisteret og søk etter en person. Ta ut inntekts data for en person
-6. Ta i bruk min kommune, Legg ut forsendelser fra SvarUT, konfigurer en tjeneste, konfigurer en lenke på en eiendom. (krever at SvarUT er er gjort)
+6. [Ta i bruk min kommune, legg ut forsendelser fra SvarUT, konfigurer en tjeneste, konfigurer en lenke på en eiendom. (krever at SvarUT er er gjort)](Minkommune)
 
 
