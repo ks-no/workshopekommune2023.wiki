@@ -7,7 +7,7 @@
 
 ## Legg ut forsendelser sendt via SvarUt
 
-1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester og aktiver tjenesten "Minkommune: Innsyn" og signer tjenestevedlegg.
+1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester og aktiver tjenesten "Minkommune: Innsyn" og signer tjenestevedlegg (Signer med testbrukeren din).
 2. Finn integrasjon SvarUT og legg denne til. ![SvarUt](minkommune_svarut.png) SvarUt vil nå få tilgang til å legge ut forsendelser på min kommune. 
 3. Trykk konfigurer på SvarUt ![SvarUT konfigurer](minkommune_svarut_konfigurer.png)
 4. Nå kan du velge hvilke kontoer i SvarUt du vil se data fra. Aktiver kontoene du har laget før. Du skal da få opp hvor mange forsendelser som er lagt ut: ![Svarut Forsendelser](minkommune_svarut_forsendelser.png)

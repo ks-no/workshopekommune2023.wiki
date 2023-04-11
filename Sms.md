@@ -8,7 +8,7 @@ Det blir ikke sendt SMS fra testmiljøet, vi faker utsending i test.
 
 ## Lag sms konto
 
-1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester og aktiver tjenesten Fiks melding og signer tjenestevedlegg. (hvis dette ikke er gjort i andre oppgaver)
+1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester og aktiver tjenesten Fiks melding og signer tjenestevedlegg (Signer med testbrukeren din). (hvis dette ikke er gjort i andre oppgaver)
 2. Velg konfigurere SMS-kontoer ![Sms konto](smskonto.png)
 3. Opprett ny konto
 4. Finn et passende navn

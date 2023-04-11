@@ -7,7 +7,7 @@
 
 ## Lag del dokument konto
 
-1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester og aktiver tjenesten Fiks melding og signer tjenestevedlegg. (hvis dette ikke er gjort i andre oppgaver)
+1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester og aktiver tjenesten Fiks melding og signer tjenestevedlegg(Signer med testbrukeren din). (hvis dette ikke er gjort i andre oppgaver)
 2. Velg konfigurer del dokument ![Del dokument konfigurer](deldokument_konto.png)
 3. Velg opprett ny konto, og finn et passende navn
 4. Her kan en se Statistikk over hvor mange dokumenter som er på kontoen, og en kan aktivere sms utsending av lenke (sms blir ikke sendt til mobiler).

@@ -8,7 +8,7 @@
 ## Lage SvarUt konto
 
 1. Gå til https://forvaltning.fiks.test.ks.no/fiks-konfigurasjon/tjenester 
-2. Ta i bruk SvarUt og signer avtale.
+2. Ta i bruk SvarUt og signer avtale (Signer med testbrukeren din).
 3. Opprett konto ![Opprett konto](svarut_konto.png)
 4. Følg wizard
    1. Gi kontoen et navn
