@@ -23,3 +23,4 @@ Denne oppgaven krever at [SvarUt oppgaven](SvarUT) er utført.
 5. For å begrense søket kan en velge edialog avsenderen. ![forsendelse](forsendelser.png)
 
 Denne forsendelsen har nå mest sannsynlig havnet i altinn. Hvis dere lager er SvarInn mottaker system så kan de automatisk importeres i sak/arkiv systemet.
+Lenken til edialog skjeamet kan en legge på eksisterende websider i kommunen.
